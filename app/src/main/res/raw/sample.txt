@@ -1,0 +1,3 @@
+Line one from res/raw
+Line two from StorageLab
+Line three read with Scanner
